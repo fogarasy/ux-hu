@@ -1,0 +1,50 @@
+/* UX.HU — Global Reset & Base */
+
+:root {
+  font: 16px/1.45 'Instrument Sans', sans-serif;
+  color-scheme: light dark;
+  color: var(--color-text, #1A1A1A);
+  background: var(--color-bg, #F5F0EB);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: var(--color-text, #F5F0EB);
+    background: var(--color-bg, #1A1A1A);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  max-width: 100%;
+  margin: 0 auto;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Instrument Sans', sans-serif;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}

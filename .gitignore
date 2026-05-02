@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.DS_Store
+*.ai
+*.psd
+UX-HU/Content/Ux.hu*

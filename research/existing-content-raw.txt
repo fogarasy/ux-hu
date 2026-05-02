@@ -1,0 +1,811 @@
+Ux.hu Content
+Szabályok az íráshoz:
+T/1 (mi) weeee
+Cheerful
+Laza
+Business casual
+Nem kell, hogy vicceskedő legyen
+Rövidebb, egyszerűbb mondatok
+Idézetek: lefordítva magyarra, hivatkozások megjelölve
+Cikk végén lábjegyzet, amiben források és könyvek szerepeljenek
+5-7 perces olvasási idejű cikkek (5000 karakter kb)
+Cikk template
+Kopizz egy ilyen táblázatot és ebbe írd bele a cikket.
+Ebbe a doksiba dolgozz kérlek. (így elkerülhető, hogy 1000 helyről kelljen összemergelni majd.)
+Ha valamin dolgozol, a címe elé írd oda a neved pl (Eszter), hogy a doksi outline-ban (dokumentum vázlat) látszódjon és ne dolgozzunk többen ugyanazon.
+A “Keret”-be definíciók vagy idézet vagy egyéb háttér tudás kerüljön
+Az ajánlóba pedig írj releváns másik ux.hu cikket.
+Ha valahova illene ábra, azt is jelöld!
+Cím:
+Cikk template
+Alcím:
+(Nem kötelező megadni)
+Bevezető:
+(Rövid, kb 200-300 karakter)
+Cikk tartalom:
++
+Keret 1
+Keret 2
+Keret 3
+Cikk szövege...
+Keretes tartalom 1:
+Ábra: a szükséges illusztráció leírásával közbeszúrva. Lehet link is, ha konkrét ábrát kell átrajzolni.
+Cikk szövege...
+Keretes tartalom 2:
+Cikk szövege...
+Keretes tartalom  3:
+Cikk szövege...
+Ajánló 1:
+Ux.hu-n szereplő másik cikk
+Ajánló 2:
+Ajánló 3:
+Források:
+Tartalomjegyzék
+cím
+státusz
+Írta/Írja
+1
+Mi az a UI?
+90 % – Tomi átnézte, Mika javította
+Mika
+2
+Mi az a UX?
+100 % – Eszter + Dana átolvasta
+Eszter
+3
+Mire épít a UX?
+100 % – Dana átnézte
+? + Mika
+4
+Design Thinking
+Kész - Tomi olvasd át
+Zsófi
+5
+Business Design
+20 % – In progress
+Zsófi
+6
+Service Design
+In progress
+Zsófi
+7
+Miért hasznos a UX design?
+20 % – In progress
+Eszter
+8
+Mire jó a DT?
+–
+–
+9
+DT az egyes üzletágakban
+–
+–
+10
+UX az iparágakban
+–
+–majd
+11
+Mit ad hozzá a UX szempontú tervezés egy termékhez / megoldáshoz?
+–
+–nem kell
+12
+Jelölők (Signifyers)
+–
+–nem kell
+13
+UX eszközök és módszertanok ábra + rövid leírás
+Ábra design!! Alex, Dana
+14
+Innováció és UX
+Tomi
+15
+Rossz és jó ikonok az interface designban
+50% - In progress
+Dana
+16
+Megengedő Interfacek, a hibázás lehetősége
+95 % – átnézitek? https://docs.google.com/document/d/1StdfNwpzQGX3ooP5q_r5tHCg-ZhRXCEbLSE7Vs8YEbI/edit?usp=sharing
+Mika
+17
+Universal design
+100% kész, - Dana átnézte
+Eszter
+18
+AgIeLE fejlesztés és UX / Agile UX
+Tomi
+19
+A fejlesztő is felhasználói élményt tervez
+Tomi
+20
+Digitális transzformáció és UX
+Tomi
+21
+Vállalati továbbképzés: ws vagy beosztottat tanfolyamra (előnyei)
+Tomi
+22
+A vásárlói út tervezése avagy customer journey mapping
+Tomi
+23
+Service Design üzleti előnyei
+Tomi
+Cím:
+Mi az a UI design?
+Alcím:
+Mivel foglalkozik a User Interface designer?
+Bevezető:
+(Rövid, kb 200-300 karakter)
+Cikk tartalom:
++
+Keret 1
+Keret 2
+Keret 3
+Mi a különbség a UX és a UI között?
+Röviden: semmi.
+Bővebben: nem különbség van UX és a UI között, hanem kapcsolat.
+User Experience (UX) = felhasználói élmény
+Logikus megoldások, benyomások, ergonómia
+Egy szolgáltatás vagy egy alkalmazás felhasználói élményét megtervezni olyan mérnöki munka, mint egy irodaház terveit elkészíteni. Hol legyen a bejárat? Hol legyen a lift és a lépcsőház? Melyik helyiségek nyíljanak egymásból, és melyek legyenek külön?
+Ha egy ismeretlen irodaházban, a 8. emeleten van találkozónk, számíthatunk rá, hogy a recepció a bejárattal szemben lesz, és valahol a lépcső közelében lesz a lift, ami a folyosón tesz ki – és nem a mosdóban. Számíthatunk arra is, hogy a tárgyalóban csend lesz, a megbeszélést nem fogják oda nem illő hangok, illatok és emberek megzavarni.
+Az online világban is előre tudjuk, mi történik, ha egy alkalmazásban a logóra kattintunk, sejtjük, hogy hol kell keresni egy weboldalon a kapcsolati adatokat, és mit jelent az, ha egy gomb halványszürke.
+(A User Experience designer feladata a felhasználót érő hatásokat és élményeket megtervezni.)
+A User Experience designer feladata azoknak az eszközöknek a megtervezése, amik a felhasználók élményét alakítják a szolgáltatás használata során.
+User Interface (UI) = felhasználói felület
+Irányjelzés, stílus és esztétika
+A felhasználói felület tartozhat egy géphez, vagy egy alkalmazáshoz, amivel az ember kapcsolatba lép. A UI designer és a UX designer munkája úgy függ össze, mint a belsőépítész és az építész munkája. A belsőépítész tervezi meg a terek hangulatát, az irodaház irányjelzéseit, jelrendszerét. Ő választja ki a színeket és burkolatokat.
+Egy színház reprezentatív fogadótere nem lehet autós játszószőnyeggel burkolva, viszont egy gyerekrendelő barátságos, bizalmat keltő kell, hogy legyen. A stílus választása, a hangsúlyok mind befolyásolják és vezetik a hely élményét.
+Az online világban pedig tudjuk, hogy ha a zöld gombra kattintunk, megerősítjük a vásárlást, és az orvosoknak valószínűleg nem fogják kedves, animált illusztrációk elterelni a figyelmüket a páciensről egy endoszkópos műtét során. A UI design befolyásolja a használhatóságot, megadja a hangnemet és tovább alakítja a felhasználói élményt.
+UX: agy, UI: szív
+A UX designer objektív szempontok szerint tervez. Minden tervezési munkát alapos kutatómunka előz meg, ahol a tervezők feltérképezik a felhasználók igényeit. A UX designer munkája nem látványos, mert a tervek fekete vonalakból állnak, és csak a gyakorlott szem látja benne a végleges terméket.
+A UX designer terveit a UI designer feladata színekkel és formákkal felöltöztetni, illusztrációkkal színesíteni, befogadhatóvá tenni.
+A UX – UI nélkül:
+egy méregdrága irodaház, amit egy Jégvarázs rajongó, 7 éves kislány rendezett be.
+A UI – UX nélkül:
+egy gyönyörű irodaház, amiben mindenki eltéved, és a főnök irodája a szertárból nyílik.
+UX, UI, két jó barát
+Egy termék tervezésekor az első lépés az alapos kutatómunka, ami során megismerhetjük, hogy mi a felhasználók célja és az alapok lefektetése, hogy mit tudjon a termék. A UX designer egy kutató vagy egy Service Designer munkájára támaszkodva megtervezi találkozást a felhasználó és a termék között, végül a User Interface, a felhasználói felület a találkozó helye, ahol a kapcsolatfelvétel és a kommunikáció megtörténik.
+A UI designer feladata, hogy ez a találkozás úgy történjen meg – olyan legyen a felhasználói élmény – ahogy azt a tervezői csapat elképzelte.
+Ha ez egy rövid, formális találkozó, akkor egy nagyon egyszerű, lényegretörő felületre lesz szükség.
+Ha a találkozó során nagy mennyiségű adat cserél gazdát, a felhasználónak precízen rendezett felületre lesz szüksége.
+Ha a cél a szórakozás, vagy kikapcsolódás (vagy ha a célcsoport vevő erre) a felhasználói felület lehet izgalmas és különleges.
+Milyen a jó User Interface?
+Önazonos:
+nem akar többet, mint ami a célja. Stílusában képviseli a brand értékeket, a termék üzenetét.
+Következetes:
+rengeteg időtől és fáradtságtól kíméljük meg a felhasználót, ha nem kell újból és újból felfedeznie, hogy a célját hogy érheti el.
+Nem öncélú:
+csak akkor kelti fel a felhasználó figyelmét a különlegességével, ha ez abban a helyzetben indokolt.
+Gazdag:
+precíz, változatos eszközökkel pixelpontosan megtervezett mestermunka.
+Rugalmas:
+minden platformon, minden méretben jól működik.
+Miért van szükség UI designra?
+A megfelelő felhasználói élmény megtervezéséhez a UI designer munkája elengedhetetlen. Az esztétikusabb interface-eket a felhasználók eleve jobban használhatónak gondolják még mielőtt kipróbálnák működés közben. A jó designnal ellátott user interface így a piaci versenytársak között mindig kiemelkedik.
+Ha szeretnénk megújítani termékünket, valószínűleg nem elég csak a csomagolást, a felhasználói felületet megújítani. Az ügyfelek hamar rájönnek majd, hogy maga a termék változatlan és akár visszafelé is elsülhet a dolog.
+Milyen kompetenciákra van szükség a jó UX tervezéshez?
+User Researcher (kutató)
+Ha szeretnénk jobb eredményeket elérni a piacon, a felhasználók valódi szükségleteire választ adó termékre van szükség. A User Researcher feltérképezi a felhasználók szokásait, és segít megértenünk motivációit.
+Service Designer (szolgáltatástervező)
+Ha új terméket szeretnénk bevezetni, vagy meglévőt fejleszteni Service Designerre van szükségünk, aki segít megteremteni a kapcsolatot az ügyfelek igényei és a szolgáltatásunk között, a szolgáltatás megtervezésével.
+User Experience Designer (felhasználói élmény tervező)
+Ha a Service Designer segítségével kialakult az ígéretes kapcsolat a szolgáltatásunk és az ügyfeleink igényei között, akkor User Experience designerre van szükségünk, aki megtervezi a szolgáltatás vagy termék használatának folyamatát.
+User Interface Designer (felhasználói felület tervező)
+Ahhoz, hogy az a munka, pénz és idő, amit termékünk eddigi fejlesztésére áldoztunk megfelelően célba érjen, szükségünk van a User Interface Designer munkájára, aki az új terméket megfelelően tálalja a felhasználók számára.
+Keretes tartalom 1: A szerepkörök egymásra épülnek és sokszor egybe is olvadnak. Design csapattól függően egy UX Designer ugyanúgy kutathat, egy Service Designer szintén kiválthatja a kutatói feladatokat és a tervezés egy részét, vagy egy UI designer dolgozhat UX designer feladatkörökben is. Ha a csapat specializáltabb, a szerepek akár tovább bonthatók.
+Keretes tartalom 2:
+Keretes tartalom  3:
+Ajánló 1:
+Ajánló 2:
+Ajánló 3:
+Cím:
+Mi a UX? (Eszter)
+Alcím:
+-
+Bevezető:
+A UX a User Experience, vagyis magyarul felhasználói élmény rövidítése. A személy, aki ennek tudatos formálásán dolgozik, a UX Designer. A UX több tudományra építő multidiszciplináris terület, amire számtalan ok miatt érdemes figyelnünk, ha szolgáltatást tervezünk.
+Cikk tartalom:
+A UX a User Experience vagyis magyarul felhasználói élmény rövidítése. A személy, aki ennek tudatos formálásán dolgozik, a UX Designer. A mindennapi gyakorlatban sok esetben a UX már pozitív jelzőként szerepel, pedig minden interakciónak van felhasználói élménye: van ahol ezt pozitív jelzők illetik (például hatékony, gyors, könnyű és kényelmes), de lehet negatív, frusztráló is ha a felület nem felhasználóbarát.
+Keret 1:
+Definíció: "User experience" encompasses all aspects of the end-user's interaction with the company, its services, and its products.”
+“A felhasználói élmény magába foglalja a végfelhasználó a céggel, annak szolgáltatásaival és termékeivel való interakció összes aspektusát.”
+Forrás: The Definition of User Experience (UX) by DON NORMAN and JAKOB NIELSEN
+A User Experience Design az egyensúly teremtés három fő tényező között:
+A felhasználó, aki a termékkel interakciót folytat,
+A technológia, amit alkalmazunk és
+Az üzlet, aki a terméket vagy szolgáltatást nyújtja.
+ÁBRA: fenti 3 krumpli balansza
+Mindhárom tényező igényeit és lehetőségeit ismernünk kell, hogy a tervezett termékünket jó legyen használni, problémát oldjon meg és ne generáljon újat, az alkalmazott technológia lehetőségeit és adottságait kihasználva illeszkedjen a rendszerbe és nem utolsó sorban az üzleti igények és elvárások is megjelenjenek, hogy a termék vagy szolgáltatás piacképes legyen, beváltsa a hozzá fűzött üzleti elvárásokat.
+A UX Designer feladata a felület mögött található logikát és a felületen megvalósuló cselekedeteket (akciókat) megtervezni, tudatosan hatékonnyá, kényelmessé, egyértelművé alakítani.
+Milyen tényezők hatnak a felhasználói élményre?
+A legtöbb megoldás esetén a legfontosabb az, hogy a termék vagy szolgáltatás értéket képvisel-e a felhasználó számára a munkafolyamatában, közelebb viszi-e a céljához.
+Az értékesség alappillérei:
+Hasznosság (useful):
+Valóban segíti-e a termék a felhasználót a céljai elérésében?? Olyan és annyi funkciót adunk, amely szükséges, de épp elégséges?
+Használhatóság (usable):
+A ‘felhasználóbarát’ megoldás magában foglalja a tanulhatóságot, megjegyezhetőséget, logikus és következetes design-t.
+Megtalálható (findable):
+A termék vagy  a funkció a neve alapján kereshető? A felhasználó feladata közben kézenfekvő csatornákon át rá tud találni? (például Google keresőből).
+Megbízható (credible):
+Hiteles és megbízható a termék mögött álló csapat vagy szervezet? A közölt információk valósak? A működés törvényes, vagy megfelel a szükséges szabványoknak?
+Vonzó (desirable):
+Itt az esztétikán túl több tényező is befolyásolja a termékről alkotott percepciónkat: a piaci pozícionálás, a trendek és divat, a brand és márkaélmény mind hatással vannak arra, hogy miképp éljük meg az interakciót.
+Hozzáférhető (accessible):
+Az épületek akadálymentesítéséhez hasonlóan a digitális termékeknek is elérhetőnek kell lenniük a fogyatékkal élő vagy akadályozott emberek számára. Ugyanakkor érdemes figyelembe venni egyéb, akár időszakos akadályozott állapotokat is, mint például otthon felejtett olvasószemüveg, törött kar, vagy télen kesztyűben vezérelt eszközök.
+Milyen feladatai vannak a UX-esnek?
+A UX designer-nek jól kell ismernie az üzleti célokat: mik a konverziós célok? Miért lesz jó az üzletnek? Mit szeretnének elérni a termékkel vagy szolgáltatással? Emellett meg kell határozni azt, hogy mivel mérjük majd a sikerességet. Ezeket olyan módszerekkel érhetjük el,  mint: KPI-ok meghatározása (Key Performance Indicator), “Business Model Canvas” és Értékajánlat (Value Proposition)  készítése.
+A felhasználók
+A felhasználók ismerete is elengedhetetlen: kutatni kell a felhasználói igények és szükségletek terén, hogy olyan megoldással tudjunk szolgálni, ami a felhasználó valódi problémáját oldja meg. Meg kell ismernünk a szokásaikat és jellemzőiket is, hogy  a megoldás olyan módon működjön, mely illeszkedik a felhasználó világába, könnyen érthető és használható számára.
+Alkalmazhatunk kvalitatív (minőségi) és kvantitatív (mennyiségi) kutatási módszereket.
+ÁBRA: user
+A kontextus
+Meg kell ismerni a felhasználás kontextusát: milyen környezetben használják? Mi jellemzi a felhasználókat a termékkel való interakció közben, milyen egyéb feladatok és ingerek vonják el a figyelmüket? Milyen egyéb szoftvereket használnak még a feladatuk elvégzése közben? Végezzünk környezet elemzést.
+Az elvégzendő feladat
+A felhasználó célja, vagyis az elvégzendő feladat: meg kell határozni, hogy a felhasználónk melyik céljára vagy problémájára hoz a termékünk megoldást, illetve milyen lépéseken keresztül lehet oda eljutni
+Tipikus és sokszor említett példa a rántotta készítése: a felmerülő igény az éhség, a kontextus az egész konyha és család jelenléte. A folyamat első lépése pedig ott kezdődik, hogy kitaláljuk, hogy rántottát szeretnénk fogyasztani, majd megnézzük a hűtőben, hogy vannak-e hozzávalók. Majd döntési pont következik: ha nincs, irány a bolt. Ha van, akkor nekiállhatunk előkészíteni, stb. A folyamat vége például a mosogatás és elpakolás.
+Ha kellően körültekintően bontjuk lépésekre a folyamatot, akkor alaposan feltérképezhető, hogy a feladat elvégzéséhez milyen pontokon mire van szüksége a felhasználónknak. Ehhez is rendelkezésünkre áll több eszköz: készítsünk Customer Journey mapping-et vagy azonosítsunk Job story-kat és Jobs To Be Done -t.
+ÁBRA: Journey map
+Ezen felül érdemes körbejárni a már létező, hasonló termékeket és megoldásokat: legyenek azok konkurens vagy másik domainből választott, hasonló elven működők. Ez a konkurencia elemzés és Best Practice kutatás.
+Sok esetben a tervezendő termék már létezik és azt kell megújítani, felruházni új funkciókkal vagy tágítani a lehetőségeit. Ebben az esetben a jelenlegi megoldást is vizsgálni kell: a használatáról származó adatokat elemezni (Analytics, usability tesztek), felhasználójukat megfigyelni és megkérdezni tapasztalataikról (shadowing, contextual inquery, intterjúk).
+ÁBRA: kutatás
+UX Researcher?
+A UX Researcher kutatja
+a felhasználók viselkedését, szokásiat és szükségleteit,
+a termékkoncepció / prototípus hatékonyságát és használhatóságát
+a piac vagy kontextus lehetőségeit.
+Általában a kutatás  felhasználók megfigyeléséből, vagy azok termékkel való interakciójának vizsgálatából áll. Számos kutatási metódus közül lehet kiválasztani az épp megfelelőt. A kutatásból nyert adatok alapján két csoportba lehet sorolni a kutatási módszereket.
+Kvalitatív kutatási módszerek:
+A kutatás során a megfigyelésből megállapítható, hogy a vizsgált felhasználó számára az adott funkció vagy folyamat könnyedén vagy nehézkesen használható.
+Ezeknek a módszereknek a használatával közvetlenül megállapítható, hogy a vizsgált funkció használata nehézkes-e a felhasználó számára. A kutatók megfigyelik, hogy a felhasználó kínlódik a funkcióval, illetve melyek azok a megoldások, amik jól működnek és meg kell őket tartani a tervekben. A problémás részek azonosítása után a UX Designerrel együtt (vagy átadva a kutatási eredményeket) lehet javítani a funkciók működésén és módosítani vagy újratervezni azokat.
+Kvantitatív kutatási módszerek:
+A vizsgálatok során valamilyen előre meghatározott metrika alapján történik a felhasználó vizsgálata, mérése. Ilyen lehet például a feladat teljesítési aránya vagy teljesítés ideje (hány feladatot tudott teljesíteni és azokat mennyi idő alatt?).
+A kvantitatív adatok alapján közvetett következtetés vonható le a design használhatóságáról. Következtethetünk a felhasználó teljesítményére vagy a használhatóságról benne kialakult képre. A kvantitatív kutatások eredményei egyszerű számok, melyeket nehéz feldolgozni referencia pontok hiányában. Kérdés lehet, hogy egy feladat esetében a 76%-os sikeres teljesítés jónak számít-e? Sok esetben másik design-hoz viszonyítva nyernek ezek az értékek jelentőséget. Érdemes tehát viszonyítani: egy szabványhoz vagy a meglévő, régi design-hoz, esetleg egy versenytárs hasonló megoldásához.
+Ajánló 1:
+Mi a UX előnye?
+Ajánló 2:
+UX az iparágakban
+Ajánló 3:
+Mi a SD?
+Cím:
+Miért hasznos a UX Design?
+Alcím:
+-
+Bevezető:
+A UX design a termék vagy szolgáltatás a használhatóságát, szerethetőségét határozza meg, így az üzlet és felhasználó számára egyaránt értéket képvisel. Röviden: UX designer nélkül nem érdemes nekilátni.
+Cikk tartalom:
++
+Keret 1
+Keret 2
+Keret 3
+A “UX-es” (azaz a UX Designer)  számos olyan dolgot csinál, ami a termék vagy szolgáltatás minőségét emeli és ezáltal az üzlet és felhasználó számára egyaránt értéket képvisel, konkrét előnyökkel jár. Az ő dolga, hogy az használható, szerethető legyen. Sokan varázslásnak nézik, mások felesleges kiadásnak. Vajon a felhasználó központú tervezés (User Centered Design - UCD) valóban megtérül?
+Keret 1:
+“A felhasználói élmény (UX) arra fókuszál, hogy alaposan megismerjük a felhasználókat: mire van szükségük, mi értékes számukra, a képességeiket és limitációikat. Ugyanakkor figyelembe veszi a projektet vezető csoport üzleti érdekeit és célkitűzéseit. A bevett, jó UX gyakorlatok magasabb minőségre emelik a felhasználó termékkel vagy szolgáltatással való interakcióját és az arról alkotott képet.”
+www.usability.gov/what-and-why/user-experience.html
+Business vs User igények?
+Az üzleti célok alapos feltérképezése elősegíti, hogy a termék piac-  és életképes legyen. A termékek és szolgáltatások legjavára jellemző, hogy valamilyen formában (anyagi vagy egyéb) meg kell térülnie.
+Mivel a digitális marketing egyre elterjedtebb, a tervezési szerepkörökbe egyre több marketing, sales vagyis üzleti terület igényei csatornázódnak be.
+Ezek az igények a UX Designer számára egyre inkább adottságként vagy limitációként érzékelhetők, hiszen előfordul, hogy ellentétes érdekek ütköznek a tervezőasztalon: az egyszerű, célirányos felhasználói folyamat és például marketing adat bekérése nem feltétlenül egyértelmű, hogyan is fér meg egymás mellett. Ilyen esetben a tervező a “lehető legjobb” megoldást kell, hogy válassza az adott helyzetben, súlyozva és mérlegelve az érdekek megvalósításának hatását. Ezt mérlegelve kialakítható egy olyan optimum, amely például a marketing igényeket kielégíti, de mégsem hátráltatja annyira a felhasználót, hogy az zavaró legyen vagy a folyamatot elhagyja.
+A fejlesztési módszertantól függetlenül (legyen az vízesés modell, vagy agilis fejlesztés) a “korai bukásra”, vagyis a tervezési zsákutcákra minél hamarabb fény derül, annál kevesebb a konkrét végcél szempontjából felesleges munka. Természetesen egyik tervezési folyamat sem lineáris, vagyis vannak közvetlenül nem hasznos eredmények vagy irányok, de fontos, hogy a UX tervezésen felül ne menjen további grafikai vagy fejlesztési erőforrás a meg nem valósuló megoldásba.
+Ezt biztosítja a számos prototipizálásra alkalmas eszköz, mellyel a UX designer dolgozik: drótvázak, alacsony és magas fidelitású prototípusok, melyeken lehet felhasználói teszteket futtatni, vagyis a működési koncepciót validálni - fejlesztés vagy kód írása nélkül.
+Ajánló 1:
+Ajánló 2:
+Ajánló 3:
+Cím:
+Mire épít a UX design?
+Alcím:
+(Nem kötelező megadni)
+Bevezető:
+Termékek és szolgáltatások tervezésénél a legfontosabb szem előtt tartani, hogy embereknek tervezünk. Az emberi viselkedés pszichológiai vizsgálata ezért nagy segítség a termékek tervezésekor: vannak olyan észleléssel és mintafelismeréssel kapcsolatos alapelvek, amelyek minden ember esetében igazak.
+Cikk tartalom:
++
+Keret 1
+Keret 2
+Keret 3
+Viselkedésünk és gondolkodásunk megértése
+Termékek és szolgáltatások tervezésénél a legfontosabb szem előtt tartani, hogy embereknek tervezünk. Az emberi viselkedés pszichológiai vizsgálata ezért nagy segítség a termékek tervezésekor. Mindannyian más tapasztalatokkal és motivációkkal bírunk, több millió inger versenyez a figyelmünkért - épp ezért, ha nem muszáj, nem szeretnénk egy feleslegesen bonyolult rendszert, vagy interface-t megtanulni.
+Különbözőségünk ellenére vannak mindegyikünkre igaz alapelvek, amik figyelembevételével sokkal szerethetőbb termékeket és élményeket tervezhetünk.
+Az észlelés
+Minden emléket, látványt, benyomást, minden rajtunk kívül eső dolog megismerését érzékszerveink teszik lehetővé. Ezeknek az ingerek feldolgozását észlelésnek nevezzük. Az észlelés összetett folyamat, melynek a vizsgálatával a kognitív pszichológia területe foglalkozik, kutatási eredményei pedig felhasználhatóak a terméktervezésben.
+A szemmozgás megfigyelése
+Kísérletek bizonyítják, hogy az emberek sűrű szövegezésű weboldalakat (mint például hír-oldalak vagy blogok) esetében először a függőlegesen lefelé “scannelik” az oldalt, majd ha valami felkelti az érdeklődésüket, a tekintetük fokozatosan jobbra halad.
+Ezt nevezzük F vagy E mintázatnak. Kevesebb szöveggel rendelkező oldalak esetén ezzel ellentétben az ember szeme először horizontális mozgást végez, majd átsiklik a felületen és egy “Z” betű lerajzolásához hasonlóan újból jobbra halad.
+A szemmozgás szokásainak ismeretében tudatosan terelhetjük a felhasználó figyelmét egy weboldalon belül, a megfelelő tagolás és hierarchia kialakításával.
+A szokás hatalma
+Minden alkalommal, amikor olyan tárggyal, vagy eseménnyel kerülünk szembe, amivel még nincsen konkrét tapasztalatunk, igyekszünk párhuzamot keresni az új, és egy hasonló, régi élmény között. Ez ugyanúgy vonatkozik egy weboldalra vagy applikációra, mint bármi másra a környezetünkben.
+Hogyan működik ez a párhuzam keresés?
+A mintafelismerés lehetővé teszi, hogy akkor is be tudjunk azonosítani egy tárgyat, ha konkrétan azzal a  típusával még nem találkoztunk. A legújabb elméletek szerint (Biederman - http://www.pigeon.psy.tufts.edu/avc/kirkpatrick/whatwhere.htm) az ember nem a tárgy egészét vizsgálja amikor azt azonosítani szeretné, hanem alapvető formákra, úgynevezett geonokra bontja azt.
+Offline mintafelismerés
+Ennek köszönhetően akkor is felismerünk egy autót, ha azzal a konkrét modellel nem találkoztunk, hiszen be tudjuk azonosítani a kerekeket, a formát, az ablakok elhelyezkedését. Ehhez hasonlóan egy weboldalon is vannak olyan elemek, amik vagy megjelenésükben, vagy elhelyezésükben sugallják azt, hogy mire valók. Ezt affordanciának nevezzük.
+Online mintafelismerés
+A fizikai világban a gomb egy olyan tárgy, ami kiemelkedik a síkból, így azt indikálja, hogy megnyomjuk. Ezért először a digitális használatban is ezt a 3D-s hatást igyekeztek elérni a tervezők, hogy az affordancia megmaradjon és ne kelljen új működési rendszert megtanulni.
+Ez az ábrázolás alakult és fejlődött később a mai trendeknek megfelelően: a “gombságot” ma már egy egyszerűbb, négyszögletes forma jelenti.
+A jó UX két alappillére
+Ha egy online vásárlást a felhasználó nem tud rutinszerűen megoldani, mert nem a megszokott lépésekből áll, vagy mert nem a megszokott mintákra épül, frusztrált lesz és megnő az esélye annak, hogy feladja a célját, és nem vásárolja meg a kiszemelt terméket.
+A mintáktól eltérő, azaz a kognitív akadályt jelentő megoldások egy szolgáltatás során terhelik a felhasználót. A UX designer feladata a szolgáltatás használatát úgy megtervezni, hogy ez a kognitív terhelés ne akadályozza a használatot.
+Egyszerűbben fogalmazva: úgy, hogy a szolgáltatás használata jó élmény legyen. Hogy érhetjük ezt el?
+Ergonómia
+Az ergonómia a munkafolyamatokkal, illetve ezeknek az ember számára gazdaságos és a legkisebb erőkifejtést igénylő eszközök kialakításával foglalkozó tudomány.
+Offline ergonómia
+Fizikai termékek kapcsán amikor ergonómiáról beszélünk a komfortos, biztonságos és hatékony használatra gondolunk. Egy olló ergonómikus, ha kis erőkifejtéssel, hatékonyan vágja a papírt, kényelmes, kézbeillő fogása van és használata biztonságos, nem csípi be könnyen a kezünket.
+Online ergonómia
+Az online világban egy terméknek ugyanilyen jól kell reagálnia a felhasználói igényekre. Egy orvosi alkalmazás használatával kis erőkifejtéssel, hatékonyan szeretné az orvos a beteg szükséges adatait látni. A céljának megfelelő funkciókat – például recept nyomtatás, lelet nyomtatás – szeretné kényelmesen, gyorsan elérni. A biztonság és megbízhatóság egy orvosi szoftver esetében kiemelten fontos.
+A UX designer a felhasználói élmény tervezésekor figyelembe veszi a felhasználók szokásait, életkorát, tudását, fizikai és mentális képességeit, érzelmi szükségleteit, a megjelenítő eszköz adottságait.
+Affordancia
+Egy tárgy azon tényleges és elvárt tulajdonságai,
+amik meghatározzák a használat lehetséges módjait.
+Offline affordancia
+Érzékelt affordancia
+Egy fiókosszekrény elemein található fogantyú azt indikálja, hogy annál fogva a fiókokat kihúzhatjuk, a fiókok mélysége és körülhatároltsága pedig lehetőséget nyújt arra, hogy tárolásra használjuk őket.  Egy szék vízszintes, lapos felülete megfelelő arra, hogy leüljünk rá, míg a döntött támla kényelmesen megtámasztja a hátunkat.
+Rejtett affordancia
+A széket a szokástól eltérően arra használjuk, hogy ráállva levegyünk valamit a polcról.
+Hamis affordancia
+A modern konyhákban a tűzhely alatti legfelső fióknak legtöbbször fogantyúja is van – de kihúzni nem lehet. Első és második ránézésre is tulajdonsága alapján elvárjuk, hogy egy bizonyos módon működjön, de mégsem az történik.
+Online affordancia
+A digitális világban a UX designer feladata, hogy a felhasznált jelek és tulajdonságok, amik a helyes használathoz vezetnek, a felhasználók számára egyértelműek legyenek.
+Ha egy weboldal vagy applikáció használata során nem értünk valamit, ha nem érjük el a célunkat rövid időn belül, inkább keresünk egy másik megoldást, amin nem ütközünk ilyen akadályokba. Éppen ezért nagyon fontos, hogy egy szolgáltatás használata egyszerű és intuitív, tapasztalatokon alapuló legyen.
+Explicit affordancia
+Ha egy weboldalon egy “Kattints ide további tartalomért” feliratot látunk, akkor is egyértelmű lesz számunkra, mit tegyünk, ha nem tudjuk, hogy egy kék színű aláhúzott szöveg általában egy linket indikál.
+Kifejezetten ajánlott ezt a módszert használni olyan esetekben, amikor a leendő felhasználó nem mozog ismerősen digitális felületeken, az interface innovatív, egyedi elemeket tartalmaz, vagy az interakció nehezen jelölhető (például nagyítás és kicsinyítés érintőképernyőn).
+Pattern affordancia
+Patternnek (azaz mintázatnak) nevezünk olyan elemeket, amik jelentése mindenki számára egyértelmű. Ilyen például, hogy egy weboldal bal felső sarkában elhelyezett logó az adott weboldal főoldalára navigál minket, egy kukát ábrázoló ikon az elemek törlésére való, vagy egy olyan felirat, ami mellett egy lefelé mutató nyíl található további opciók megjelenítésére szolgál.
+Olyan felhasználók esetében viszont, akiknek még nincs az eszköztárában ez a tudás, például 6-7 éves gyerekek, sokkal több időbe telik egy ilyen elem dekódolása.
+Rejtett affordancia
+Ahogy azt már a székkel kapcsolatban is említettük, egy tárgy bírhat olyan indikátorokkal is, amik nem feltétlenül látszanak elsőre. Tervezők gyakran élnek ezzel a lehetőséggel olyan felületek esetében, amik túlságosan zsúfoltnak tűnnének, ha minden indikátor jelen lenne rajtuk egy időben. Azon viszont, hogy mit rejthetünk el a felhasználók elől, érdemes elgondolkodni. A rejtett affordancia velejárója ugyanis, hogy elképzelhető, hogy a felhasználó sosem találja meg. Éppen ezért olyan funkciókra szokás használni, amik a termék szempontjából nem elsődlegesek, és esetleges hiányukkal a termék nem veszít a használhatóságából. Egy funkció elrejtése lehetséges például egy hover állapot létrehozásával (ami csak akkor válik láthatóvá, ha fölé visszük az egeret).
+Metaforikus affordancia
+Egy fizikai tárgy képének beemelése egy dizájnba nagyban felgyorsíthatja a megértési folyamatot. Egy telefonkagyló mindenki számára egyértelműen jelzi, hogy a gomb megnyomásával hívást kezdeményezhet.
+Hamis affordancia
+Pontosan ugyanazt takarja, mint fizikai tárgyak esetében. Egy elem tulajdonságai azt indikálják, hogy bizonyos módon, működik, de az interakció után más eredményt kapunk mint amit vártunk, vagy semmilyet. Ezt okozhatja például nem megfelelő elhelyezés, vagy a megszokottól eltérő színkódolás. Például egy, a többi szövegtől eltérő színű, aláhúzott szövegrészlettől azt várnánk, hogy megnyit egy másik oldalt, de a várt eredmény elmarad. Rosszabb esetben nem hogy nem érünk el eredményt, de az ellenkezőjét érjük el annak amit akartunk. Azzal, hogy egy törlésre való gombot zöldre színezünk, megkockáztatjuk, hogy a felhasználó fájlokat veszít, vagy vissza kell lépnie a folyamatban, hogy a felület által okozott hibát kijavítsa. Minden ilyen akadály, amit a felhasználó elé gördítünk növeli annak az esélyét, hogy az feladja a próbálkozást, és más megoldás után néz.
+Negatív affordancia
+Egy felület tervezésénél minden bizonnyal bele fogunk futni olyan folyamatokba, amiknek egy bizonyos pontján meg kell állítanunk a felhasználót. Egy regisztrációsorán csak akkor tudunk tovább lépni, ha minden mezőt kitöltüttönk. Amíg ez nem történik meg, addig az űrlap alján található gombra kattintva semmi sem történik.
+A fontos különbség eközött, és a hamis affordancia között, hogy ebben az esetben egy tudatos döntésnek köszönhető, hogy az interakció nem vezet eredményre. Ilyenkor azonban fontos, hogy az elem megjelenésében is tükrözze, hogy ideiglenesen nem megnyomható. Az űrlap alján lévő gomb formája és a felirata nem változik, de bevett módszer ennek érzékeltetésére az elem elszürkítése. További segítségként, ha a felhasználó mégis rákattintana, megjeleníthetünk egy magyarázó feliratot, például, hogy csak a kötelező mezők kitöltése után léphet tovább.
+Összefoglalás
+Az jó felhasználói élmény eléréséhez fontos, hogy ne gördítsünk a felhasználóink elé felesleges akadályokat. Ehhez meg kell ismernünk a felhasználóink szokásait és céljait, majd termékünk adottságait és megoldásait úgy kell alakítani, hogy lehetőséget teremtsünk céljaik hatékony és kényelmes elérésére. A gyakorlatban ez ergonómikus felhasználói felületet és a megoldások helyes affordanciáját jelenti.
+Keretes tartalom 2:
+Keretes tartalom  3:
+Ajánló 1:
+Rossz és jó ikonok az interface designban
+Ajánló 2:
+Ajánló 3:
+TODO Mit ad hozzá a UX szempontú tervezés egy termékhez/megoldáshoz?
+Jobb élmény, elégedettebb felhasználók, elköteleződött ügyfelek
+Konverzió növelés
+Hatékony munkavégzés (b2vb esetben sok pénz spórolása)
+Kevesebb hiba, churn, idegeskedés az összes következményével
+Fejlesztési idő csökkenése
+Elköteleződött ügyfelek
+Etika
+TODO - Jelölők (Signifyers)
+TODO
+Cím:
+Mi a Design Thinking?
+Alcím:
+Design Thinking alapjai
+Bevezető:
+A Design Thinking tervezői módszertan az elmúlt években már Magyarországon is teret hódított az üzleti szférában és többek között az üzleti gondolkodás számára nyújt új fajta, kreatív probléma megoldási módot. A designer tervezői hozzáállását és módszereit ötvözi az üzleti mechanizmusokkal, ahol az emberek igényeit mindig középpontba helyezi a tervező, és így hoz létre új, avagy fejleszt már meglévő üzleti stratégiát és szolgáltatásokat, termékeket. A Design Thinkinget az élet számos területén lehet alkalmazni, mint kreatív problémamegoldó eszközt, kezdve a mindennapi életünkkel, az üzleti életen, a szolgáltatói szektoron keresztül, egészen a civil szféráig.
+Cikk tartalom:
++
+Keret 1
+Keret 2
+Keret 3
+Design Thinking definíció
+A Design Thinking tervezői módszertan az elmúlt években már Magyarországon is teret hódított az üzleti szférában és többek között az üzleti gondolkodás számára nyújt új fajta, kreatív probléma megoldási módot. A designer tervezői hozzáállását és módszereit ötvözi az üzleti mechanizmusokkal, ahol az emberek igényeit mindig középpontba helyezi a tervező, és így hoz létre új, avagy fejleszt már meglévő üzleti stratégiát és szolgáltatásokat, termékeket. A Design Thinkinget az élet számos területén lehet alkalmazni, mint kreatív problémamegoldó eszközt, kezdve a mindennapi életünkkel, az üzleti életen, a szolgáltatói szektoron keresztül egészen a civil szféráig.
+A Design Thinking kreatív problémamegoldó módszer, amely során a hagyományos tervezői folyamatot és eszközöket használjuk, hogy minél innovatívabb eredményeket hozzunk létre. A Design Thinking alkalmazása során egy hatékonyabb folyamatot kínálunk kreatív eszközökkel társítva, szem előtt tartva az üzleti racionalitást, a technológiai kivitelezhetőséget és a felhasználó igényeit.
+A hagyományos tervezői módszertant és tervezői folyamatot ülteti át az üzleti életbe, így az alapja a tervezői folyamat lépései, ahol a divergens és konvergens gondolkodás váltakozik a probléma definiálásától a megoldás megvalósításáig. Emiatt számos különböző modellje létezik a Design Thinkingnek, de az alapja az összes ábrának, modellnek és folyamatnak megegyezik.
+A Design Thinking egyszerűsége és szépsége, hogy könnyen elsajátítható és bárki számára nyitott, hiszen a módszertan és  eszközök százai találhatóak meg az interneten. A nehézséget az okozza, hogy az egyes esetekre, helyzetekre, problémákra és ügyfelekre a megfelelő módszert és eszközt válasszuk ki és a megfelelő módon alkalmazzuk. Ehhez szükséges jártasság, elméleti és gyakorlati tudás, ami hozzásegít az innovatív megoldások megvalósulásához.
+A Double Diamond modell egy általános design folyamatot mutat be, amin keresztül megérthetjük a Design Thinking alapjait és lépéseit.
+ÁBRA: A Double Diamond modellt a brit Design Council terjesztette el, mint egy alap modellt, ami leírja a különböző tervezői folyamatok, módszerek általános, közös pontjait. (link)
+A folyamat négy nagyobb szakaszból áll:
+1. Felfedezés, kutatás (Discover: insight into the problem): Az adott problémakör, megoldásra váró termék, szolgáltatás, stratégia kontextusának feltérképezése.
+2. Meghatározás (Define: the area to focus upon): a probléma meghatározása és a problémahalmaz szűkítése.
+3. Fejlesztés (Develop: potential solutions): a kiválasztott ötletek, lehetséges megoldások fejlesztése.
+4. Kivitelezés (Deliver: solutions that work): az ötletek és megoldások megvalósítása.
+A Design Thinking a népszerűségét többet között az IDEO-nak és Tim Brown-nak köszönheti, aki felismerte, hogy a designerek által használt mindennapos gondolkodási és tervezői mechanizmust át lehet ültetni nem-designer közegekbe is. Így a kreatív gondolkodás, az iteratív folyamatok szép lassan beszivárogtak az üzleti életbe és megtöltötték az irodákat post-itekkel, brainstorming feladatokkal és átgondoltabb megoldásokkal.
+KERET1 - IDÉZET: Tim Brown szerint a design thinking olyan módszer/folyamat, amely a designer érzékenységét és módszereit arra használja, hogy az emberek igényeit összhangba hozza a technológiai és üzleti racionalitással; az életképes üzleti stratégiában elérhető maximális vásárlói értékkel és a piacszerzéssel.
+A Tim Brown féle Design Thinking definíciót jól ábrázolja ez a hármas ábra, ahol az üzlet, a technológia és az ember közötti megfelelő egyensúlyozás a lényeges, és ha mindhárom aspektust figyelembe vesszük és megfelelő mértékben bevonjuk, akkor létrehozhatunk jól működő, újító, a valós problémára választ nyújtó megoldásokat (termékeket, szolgáltatásokat, stratégiát).
+ÁBRA: 3 HALMAZ – DESIRABILITY, FEASIBILITY, VIABILITY
+Ábra: A Design Thinking és a Human-Centred Design három alap kritériuma. Ahol az üzleti és technológiai szempont összeér az emberek igényeivel, ott születik meg az innováció.
+E hármasság leegyszerűsítve összefoglalható:
+Mire vágynak igazából az emberek? Milyen igényeik, szükségleteik vannak?
+Mi oldható meg technológiailag?
+Mi éri meg üzletileg?
+A tervezés során az adott ötleteknél súlyozni kell, hogy rövid, közép és hosszú távon mit szeretnénk elérni, és a cég, szervezet mire képes üzletileg és technológiailag.
+KERET2 - Miért lett olyan népszerű az IDEO féle módszer?Az IDEO, a világ egyik vezető globális design ügynöksége, a neve mondhatni összeforrt a Design Thinking módszertanával. Sikerességük és népszerűségük abban rejlik, hogy egy végtelenül leegyszerűsített modellt kínálnak az ügyfeleik számára, amit támogatnak módszertani eszközökkel, előre tervezett kártyákkal és folyamatleírásokkal. Így valóban bárki számára megérthető és elérhetővé válhat a Design Thinking.Három lépésből áll ez az egyszerűsített folyamat:
+Inspiráció (inspire): a probléma vagy lehetőség megismerése, körbejárása, amire megoldást kell találni
+Ötletelés (ideate): minél több ötlet generálása a meghatározott problémára
+Kivitelezés (implement): az ötlet(ek) megvalósítása és tesztelése
+Mint minden esetben, itt is fontos a kritikai hozzáállás a módszertannal szemben. A kritikai hozzáállás nélkülözése eredményezte, hogy egyre több nagyvállalat felismerte a brainstorming és a kreatív workshopok előnyeit, profitszerzési lehetőségét, viszont kellő tudás és módszerek nélkül ezek sok esetben valóban csak post-it kupacokat eredményeznek valódiproduktum nélkül.
+KERET - Mi az a Human-Centered Design (HCD)?
+A Human-Centered Design középpontjában az ember áll, és legfőbb ismérve, hogy a tervezés, fejlesztés minden egyes lépésében a legfontosabb a valós emberi igények, szükségletek megoldása.A HCD lépései megegyeznek a Design Thinking folyamatával: a probléma kontextusának vizsgálata, ötletelés, koncepcióalkotás, fejlesztés és a megoldás létrehozása.
+KERET - Honnan ered a Design Thinking?
+A kifejezés, hogy a designra, mint gondolkodásmódra tekintsünk Herbert A. Simontól ered, aki a The Sciences of the Artificial 1969-es könyvében írt erről. Majd 1987-ben Peter G. Rowe megírta Design Thinking című könyvét (Peter G. Rowe, Design Thinking, MIT Press, 1987), a könyv hamar népszerűvé vált és nagy mértékben támogatta a designfolyamatként való használatát, majd segített, hogy az üzleti szféra felé is elterjedjen. Ehhez nagymértékben hozzájárult, hogy az 1990-es évektől az amerikai MBA (Master of Business Administration) képzésekben elkezdték alkalmazni ezt a módszertant, és hamar népszerűvé vált, hiszen az üzleti gondolkodású embereknek nyújtott könnyen értelmezhető, leegyszerűsített módszertant, új perspektívák megmutatásával. 2005-ben David M. Kelley, az IDEO alapítója létrehozta a Stanford University’s Hasso Plattner Institute of Design-t, ismertebb nevén a d.school-t, ami az egyik leghíresebb Design Thinking programot kínáló felsőoktatási intézmény lett, képzést nyújtva a Stanford egyetem többi tanszékén tanuló diákjainak (pl. a mérnöki, gyógyszerészi, üzleti, jogi és pedagógiai tanszéken). Később a Design Thinking világszerte ismertté vált az IDEO vezetője Tim Brown Change by Design (Tim Brown, Change by Design, Harper Collins, 2009) című könyve által.
+A Design Thinking elterjedése, és leegyszerűsítése természetesen magával vonzza a minőségi munka és az eredmény hígulását is, és emiatt sok esetben egyes nagyvállalatok, cégek, managerek már negatív előjelzőként használják a “post-itelést” és a “brainstorming” feladatokat. Azonban ez a tendencia megváltoztatható hozzáértő facilitálással, viszont fontos megjegyezni, hogy a Design Thinking nem varázslat és nem ad választ minden problémára, hanem egy kreatív problémamegoldó eszköz, ami segít, hogy definiáljuk az üzleti problémákat, kihívásokat és innovatív megoldásokat találjunk rá. Sok esetben előfordulhat, hogy a folyamat elején meghatározott probléma a folyamat végére megváltozik, és a kutatás és iterálások során kiderül, hogy valóban nem is arra az üzleti problémára kell választ adnunk. Ez a szépsége a Design Thinkingnek és a tervezői folyamatnak és hozzáállásnak: az iterálás és az újrakezdés lehetőségét mindig magában rejti.
+KERET: Milyen Design Thinking folyamat lépések léteznek még?
+Elsőre talán zavaros lehet a különféle Design Thinking folyamatábrák átlátása, ezért a népszerűbbeket összeszedtük:
+IBM Design Thinking Loop
+Observe = megfigyelés
+Reflect = reflektálás
+Make = készítés
+Frog Design
+Discover (analysis become insights)
+Design (insights become ideas)
+Deliver (ideas become product)
+SAP Design Thinking
+Think (generate ideas, make connections)
+Do (try, experiment, prototype)
+Look (explore and empathize)
+Google Design Sprint:
+Map
+Sketch
+Decide
+Prototype
+Test
+És ezt a hármat részletesebben leírtuk a fejezetben:
+Stanford Design School (d.school) 5 steps:
+Empathize = kutatás
+Define = meghatározás
+Ideate = ötletelés
+Prototype = prototípus
+Test = teszt
+IDEO 3 steps:
+Inspire = inspiráció
+Ideate = ötletelés
+Implement = kivitelezés
+Design Council 4D’s, Double Diamond:
+Discover = kutatás
+Define = meghatározás
+Develop = fejlesztés
+Deliver = kivitelezés
+Design Thinking alapelvek
+A Design Thinking módszertan szerteágazó, az alapjai és elvei megegyeznek, viszont ahány probléma és csapat, annyi fajta kivitelezési mód létezik. Az alábbiakban viszont az alapvető irányelveket soroljuk fel, amiknek teljesülnie kell, hogy egy sikeres Design Thinking folyamatról beszélhessünk.
+Empátia és emberközpontúság:
+Ahhoz, hogy minél több és relevánsabb insight-ot kapjunk a kutatási és tervezési folyamat során, fontos, hogy mindig szem előtt tartsuk az emberi szükségleteket és igényeket. Sok esetben egy interjú nem ad annyira mély betekintést, mint például egy megfigyelés, ahol akár eddig nem definiált új szokásokat, igényeket is felfedezhetünk, de ehhez elengedhetetlen az empátia és a nyitottság.
+Holisztikus szemlélet
+Fontos, hogy minél szélesebb körben vizsgáljuk meg az adott problémát, több tudomány és/vagy iparágat bevonva, emellett változatos hátterű csapattal dolgozva.
+Együttműködés és multidiszciplináris csapatmunka:
+Hogy minél több tudás, személyiség, gondolkodási mód és tapasztalat keveredjen, mindenki a saját biztonságos közegéből oldja meg a problémát.
+Divergens gondolkodás:
+Hogy minél több lehetséges ötletet és megoldást találjunk, fontos, hogy az első szakaszban legyen idő és nyitottak legyünk arra,, hogy minél több fajta ötlet és nézőpont születhessen.
+Konvergens gondolkodás:
+A széles és nyitott felfedezői szakasz után elengedhetetlen, hogy tudjunk választani az ötletek és lehetséges megoldások közül, fontos a konvergens gondolkodás a későbbi tovább haladásban.
+Gyors prototípus és tesztelés
+A kiválasztott ötleteket, minél hamarabb modellezni kell, hogy kiderüljön valóban megfelelő megoldást nyújt-e a problémánkra, és kielégíti-e az igényeket, szükségleteket. Minél gyorsabban kiderül, hogy esetleg nem megfelelő a koncepció, annál hamarabb újra lehet kezdeni.
+Iteráció
+A folyamatos iteráció elengedhetetlen része a Design Thinking folyamatnak, hiszen a legtöbb esetben a folyamat közben kiderülhet, hogy az elején megfogalmazott problémát újra kell definiálni, és az időközben gyűjtött insight-ok más kihívásokat mutatnak. Emiatt a folyamatos változás, bukás és újrakezdés a folyamat jótékony, támogató része.
+Káosz, bizonytalanság és megoldás
+A folyamat káosszal kezdődik, rengeteg lehetőséggel, ötlettel, majd addig iterálunk a lépések között, amíg meg nem valósul a megoldás, ami üzleti, technológiai és emberi szemszögből is elégséges.Azonban a folyamat elején nem tudhatjukés nem is szabad meghatározni, hogy mi lesz a megoldásunk, ez bizonytalanságot eredményezhet, de paradox módon magabiztosnak és kíváncsinak kell lennünk ebben a bizonytalan folyamatban.
+‘Design Thinkers’ hozzáállás
+Milyen is az a személy, aki Design Thinking módszerét használja? Az alábbiakban kiemeltünk pár fontos tényezőt, hozzáállást, ami segíti és megkülönbözteti a jó Design Thinkert az esetleges kontártól. Természetesen ezeken felül még számos tulajdonság, tapasztalat és készség hozzájárulhat a jó munkavégzéshez.
+Empátia
+Mindennek az alapja az emberközpontúság, a felhasználó igényeinek, szükségleteinek megértése és problémáinak megoldása. Ezek sok esetben nincsenek konkrétan kimondva, ezért fontos az empátia, az érzékenység és nyitottság, hogy a szavak és cselekedetek mögött is észrevegyük a szándékot és szükségleteket.
+Integrative thinking
+Az integratív hozzáállás és gondolkodásmód fontos, hiszen nem támaszkodhatunk csupán az analitikai folyamatokra, meg kell látnunk minden lehetséges alternatívát a probléma halmaz körül, legyen az akár ellentmondásos vagy sem.
+Optimizmus
+Nem számít, hogy mennyire összetett a problémahalmaz, és mennyi akadályba ütközünk a folyamat során, abban biztosak vagyunk, hogy legalább egy lehetséges megoldást találunk, ami már jobb és használhatóbb lesz, mint a meglévő alternatívák.
+Kísérletező kedv
+A kísérletezés, az állandó kérdezés, és újra definiálás elengedhetetlen része a gondolkodásmódnak. A határokat feszegetni kell és át kell lépni, hogy valós innováció születhessen.
+Kollaboráció
+Az együttműködés kihagyhatatlan rész, hiszen a termékek, szolgáltatások, stratégiák összetett problémahalmazok, amire egy szakember, egy fajta munkamódszerrel nem tud átfogó és újító megoldást nyújtani. Ezért igazán fontos a multidiszciplináris csapatmunka.
+Design Thinking lépései
+Egy tipikus design folyamat a következőképpen néz ki:
+Kutatás
+Az első lépés a kutatás, felfedezés fázisa: a felhasználó megismerése, megértése, a kérdés/probléma teljes körű feltérképezése és az empátia kialakítása.
+Meghatározás
+A második lépés a megismert felhasználói igények, szükségletek, a probléma, téma körüli tények szűrése, definiálása és interpretálása.
+Ötletelés
+A harmadik lépés az ötletelés; az előző lépések eredményeit felhasználva minél több kreatív ötlet, megoldás kitalálása.
+Prototípus
+A negyedik lépés a meglévő ötletek szűrése és a legjobb(ak) kiválasztása, ami alapján elindulhat a prototípus készítés.
+Teszt
+Az ötödik lépés a tesztelés és értékelés, amikor megoldásunkat, prototípusunkat bemutatjuk a felhasználói csoportnak és a visszajelzéseik alapján tovább fejlesztjük, vagy visszatérünk a második lépéshez és újból definiáljuk a problémát.
+ÁBRA: 5 lépésről
+Mivel egy ilyen design folyamat sohasem lineáris és a sikertelen prototípusok és újbóli próbálkozások részei a folyamatnak, természetes, ha a teszteléstől visszakanyarodunk a második lépéshez és a megismert tudás felhasználásával, újradefiniáljuk a problémakört és új megoldásokat keresünk rá, majd folytatjuk a lépéseket egészen addig, míg megfelelő megoldást találunk.
+Design Thinking eszközök, módszerek
+A Design Thinking eszközök és módszerek sok esetben más tudományterületeken már bevett kutatási, elemzési, értékelési modellek, módszerek, amelyek a design folyamat lépéseit ötvözik újszerű módszerekkel és hozzáállással. Ezért sok eszköz átfedésben lehet más metódusokkal, vagy szimplán jól ismert az üzleti, management életből vagy szociológiai, antropológiai megközelítésből. A legtöbb esetben ezek az eszközök és módszerek csak iránymutatók, nincsen egy kész recept, amit minden problémamegoldásnál alkalmazni lehet. Viszont a már fentebb tárgyalt Design Thinking alapelvek és a tervezői hozzáállás segít minket, hogy a folyamat sikeres legyen.
+Ilyen design eszközök és módszerek például:
+Kutatás fázis eszközei és módszerei:
+Megfigyelés:
+Munka, aktivitás közben megfigyelni az embereket vagy megfigyelni a teret, térhasználatot, eszközhasználatot, attól függően, hogy mi az adott probléma (forrása az etnográfiai, antropológiai alapok)
+Interjú:
+Interjúkészítés az emberekkel, akik az adott problémával nap, mint nap találkoznak és szembesülnek. Ezenfelül szükséges egyeztetünk a stakeholderekkel és esetleges más szereplőkkel, akik befolyásolják vagy hatással van rájuk a tervezett megoldás.
+Trend mátrix:
+A trend mátrix készítésekor a jelenlegi, a múlt és a jövőbeli trendeket, eseményeket vizsgáljuk meg, amelyek befolyással lehetnek az adott problémakörre. A mátrix segít abban, hogy átfogó képet kapjunk az esetleges összefüggésekről, kapcsolódásokról és egy irányt jelöljünk ki a további tervezésben.
+Kontextus térkép:
+Az adott probléma kontextusát segít feltérképezni, a rendszerben való gondolkodást támogatja.
+Five Whys:
+Iteratív kérdezési módszer, ahol a cél, hogy az ok-okozat kapcsolatot kiderítsük az adott probléma körül, és az ötödik “Miért?” kérdés végére megismerjük a probléma valós kiváltó okát
+Photo journal:
+Képi, vizuális dokumentáció a folyamatnak, kutatásnak, miközben a problémakört vizsgáljuk
+Meghatározás fázis eszközei és módszerei:
+Challenge map:
+Célja, hogy megértsük a probléma kört és definiáljuk a fő kérdéseket, amik segítenek a megoldáshoz eljutni.
+Actor map:
+Az összes szereplő aki valamilyen módon kapcsolatba kerül a definiált problémával (felhasználók, stakeholderek stb.) feltérképezése és kapcsolatihálójuk összekötése.
+Persona:
+A felhasználók, ügyfelek hasonló szokásokkal és tulajdonságokkal rendelkező csoportját képviselő fiktív személy, aki a tervezéskor segít, hogy jobban tudjunk azonosulni az ő problémáikkal..
+SWOT:
+A business és management életből jól ismert elemzési eszköz, az erősségek, gyengeségek, lehetőségek és veszélyek analizálása.
+Mindmap:
+Ötletek, gondolatok rendszerezett diagramja, ami segít analizálni az információkat és a kapcsolatokat az egyes ötletek, gondolatok között.
+How Might We kérdések:
+HMW kérdések által újradefiniáljuk és újrafogalmazzuk az állításainkat. Ez a kérdő formula segít új szemszögből megvizsgálni a problémakört, és később jó kezdőpontja lehet az ötletelés fázisnak.
+Ötletelés fázis eszközei és módszerei:
+Role-play ideation:
+Egy másik ember nézőpontjából való gondolkodás, és ötletelés
+6-3-5 brainwriting:
+Csoportos brainstorming technika, ahol 6 résztvevő, 3 ötletet ír le 5 perc időkeret alatt, majd ezt hatszor megismételjük, miközben a papírokat megosztjuk egymás között, így generálva minél több ötletet.
+6 Thinking Hats:
+Segít kizökkenteni a résztvevőket a saját gondolkodási módjukból. Mindegyik “sapka” egy-egy hozzáállást jelent, amit képviselni kell az ötletelés és kiválasztás során.
+Prototípus fázis eszközei és módszerei:
+Experience simulations:
+Prototípus készítése és tapasztalati úton való tesztelése.
+Rapid prototyping:
+Minél gyorsabb prototípus készítése, ami  segít a legjobb ötletek validálásában..
+Teszt fázis eszközei és módszerei:
+(group) interjú:
+A kutatás elején végzett interjú megismétlése, és a megoldás tesztelése a felhasználókkal, érintettekkel.
+Elevator pitch:
+Rövid, tömör, meggyőző beszéd, ami segít hogy a megoldásunkat eladjuk a stakeholdereknek, egyben mi is érthetően és egyszerűen tudjuk kommunikálni az eredményt.
+Ask for feedback:
+KERET: A különböző design módszerek és eszközök számtalan gyűjteményben megtalálhatóak, mint például:
+Bruce Hanington & Bella Martin - Universal Methods of Design
+Vijay Kumar - 101 Design Methods
+Patrick van der Pijl et all. - Design a Better Business
+James Macanufo & Sunni Brown - Gamestorming: A Playbook for Innovators, Rulebreakers, and Changemakers
+IDEO - The Field Guide to Human-Centered Design
+Mire jó a Design Thinking?
+A Design Thinking kreatív problémamegoldó módszer, amely során a hagyományos tervezői folyamatot és eszközöket használjuk, hogy minél innovatívabb eredményeket hozzunk létre. A Design Thinking alkalmazása során egy hatékonyabb folyamatot kínálunk kreatív eszközökkel társítva, szem előtt tartva az üzleti racionalitást, a technológiai kivitelezhetőséget és a felhasználó igényeit.
+Mire jó a Design Thinking?
+Az emberek (ügyfelek, felhasználók stb.) valós igényeit és szükségleteit vizsgáljuk, majd a feltérképezett problémára nyújtunk megoldást, ahol végig az ember marad középpontban
+Ezáltal valós problémákra nyújtunk valós megoldásokat
+Amit a folyamatos iterálás és tesztelés során validálunk és a végfelhasználókkal tesztelünk, így lehetőség van a gyors változtatásra, módosításra.
+Mindezt multidiszciplináris csapatban végezzük, ami hozzásegít, hogy széleskörű és változatos megközelítési módokat és megoldási javaslatokat tegyünk.
+Ezáltal új perspektívákat fedezünk fel és alternatív megoldásokat fejlesztünk.
+KERET:  ‘Wicked problem’ és Design Thinking?
+Mikor a Design Thinking előnyeiről és alkalmazhatóságáról beszélünk, legtöbb esetben hamar szóba kerül a ‘wicked problem’ kifejezés. Horst W. J. Rittel 1973-as írásában (Dilemmas in a General Theory of Planning) foglalta össze a ‘wicked’ probléma definícióját és karakterjegyeit.
+Az alábbi karakterjegyek jellemzőek a ‘wicked’ problémákra:
+komplex problémakör,
+nehezen definiálható,
+nem tudható a kimenetele,
+nem lehet eldönteni, hogy “igaz vagy hamis”,
+mindegyik ‘wicked’ probléma egyéni és különleges,
+egyes problémák más és más probléma halmazok tünetei is lehetnek,
+általában nincs egyetlen magyarázat a ‘wicked’ problémára, mert az mindig az egyén, közösség nézőpontjától függ.
+Ezek olyan összetett gazdasági, társadalmi, környezeti és kulturális problémák, amelyek mélyen gyökereznek a társadalmunkban és jelenleg nem tudunk rá megoldásokat találni, mint például klímaváltozás vagy éhínség, de a sort még hosszan lehetne folytatni.
+De mégis mi köze ennek a designhoz?
+1992-ben Richard Buchanan, neves design teoretikus könyvében “Wicked Problems in Design Thinking” összeköti a Design Thinking módszertanát és kreatív problémamegoldó folyamatát a ‘wicked’ problémák megoldásával. Javaslatot tesz arra, hogy a design módszertana, hogyan is tudná segíteni ezt a problémahalmazt a designeri gondolkodásmód és hozzáállás a fentebb leírt karakterjegyeivel vegyítve.
+Design Thinking az egyes üzletágakban
+A Design Thinking egyszerűsége és szépsége, hogy könnyen elsajátítható és bárki számára nyitott, kreatív problémamegoldó módszer, amely során a hagyományos tervezési folyamatot és eszközöket használjuk, hogy minél innovatívabb eredményeket hozzunk létre. Alkalmazása során egy hatékonyabb folyamatot kínálunk kreatív eszközökkel társítva, szem előtt tartva az üzleti racionalitást, a technológiai kivitelezhetőséget és a felhasználók igényeit.
+Emiatt nem lehet és nem is kell, hogy egyes iparágak és üzletágak a sajátjuknak érezzék, vagy egyes területeken kiemelkedően magas legyen a Design Thinking használata. Hiszen a mindennapi élettől kezdve, az üzleten keresztül, a civil szférán át az oktatásig jelen van a Design Thinking és helye van az alkalmazásának.
+Jelenleg az üzleti életben a következő tendencia és igény figyelhető meg:
+A piac telítődött és kiszámíthatatlan, ezért szükség van valamilyen megkülönböztetésre - ebben segíthet a Design Thinking, mint hozzáadott érték, hiszen valós problémára, valós megoldást nyújt az emberek szempontjait figyelembe véve.
+Ahhoz hogy egy cég fejlődjön és növekedjen, új technikákra új ötletekre van szüksége, így a kreativitás elengedhetetlen alkotóelem lett.
+Nem csak az ügyfeleket és felhasználókat kell jól megszólítani és valós megoldásokat nyújtani, hanem a munkavállalókat, alkalmazottakat is kreatívan kell motiválni és elkötelezetté tenni.
+A kiszámíthatatlanság, a folyton változó versenyhelyzet új megoldásokat kíván, erre válasz a Design Thinking, mint kreatív problémamegoldó eszköz.
+A gyakorlati alkalmazás alapján elmondható, hogy minden egyes probléma és projekt más és más. Így nem lehet kiemelni egy-egy tipikus pénzügyi, egészségügyi vagy akár marketing példát, viszont minden egyes üzletágban meg lehet találni a módját, hogy alkalmazzuk a Design Thinkinget. Úgy kell rátekinteni, mint egy eszközre vagy keretre, amit az adott probléma kör megoldására alkalmazunk, vagyis teljesen mindegy, hogy milyen szektorban vagy iparágban gondolkozunk a design módszertan elég nyitott ahhoz, hogy alkalmazásával innovatív megoldásokat hozzunk létre az adott problémára.
+Ajánlott könyvek
+Általános könyvek a Design Thinkingről:
+Tim Brown - Change by Design: How Design Thinking Transforms Organizations and Inspires Innovation
+Richard Buchanan - Wicked Problems in Design Thinking
+Nigel Cross: Design Thinking
+Roger L. Martin - The Design of Business
+Design módszerek és eszközök gyűjteménye:
+Bruce Hanington & Bella Martin - Universal Methods of Design
+Vijay Kumar - 101 Design Methods
+Patrick van der Pijl et all. - Design a Better Business
+James Macanufo & Sunni Brown - Gamestorming: A Playbook for Innovators, Rulebreakers, and Changemakers
+Ajánló 1:
+Business és Design
+Ajánló 2:
+Mi a Service Design?
+Ajánló 3:
+Vállalati továbbképzés
+TODO - Miért kell UX különböző iparágakba?
+Fintech (Megbízhatóság, folyamat optimalizálás/automatizálás, PSD2 kihívásai és lehetőségei)
+Healthcare (Megbízhatóság (emberéletek függhetnek a jó UX-től),
+Vállalatirányítás (Dokumentumkezelés, beosztások, vállalati folyamatok optimalizálása,
+HR - Enterprice sw (Nexon)
+Energy (Geometria)
+Oktatás: (Republic, OTP ws)
+Heavy indusrty: caterpillar
+UX eszközök és módszertanok ábra + rövid leírás In progress
+Innováció és UX
+A felhasználói élmény tervezés önmagában aligha számít innovatív eljárásnak. A “jó UX” ma alapkövetelménynek számít B2C és B2B környezetben is. Sokan úgy tartják, hogy maga a UX nem az innováció eszköze, mert javarészt különböző mintázatokhoz való rendezést jelent. Az alkalmazásával viszont innovatív ötleteket tudunk szülni.
+Innovációt adatból
+Innovációt gyorsabban
+A kreatív ötletek születését régóta a design csapatoktól, “kreatívoktól” várjuk. Nem véletlen, hogy emiatt a tervezők ennek kiszolgálására kezdtek el kialakítani segédleteket. A UX tervezésben tipikus formája az innnováció-gyártásnak a gyors, iteratív megközelítés. A Lean UX módszertanban az ötleteket darabolják és gyors prototipizálással gyorsan le is tesztelik.
+“Fail Early” — hasaljunk el gyorsan, ha az ötlet rossz! A “bukjunk gyorsan” nem a legvonzóbb felirat egy vezető zászlajára. Az üzleti életben megszokhattuk, mandátumokban, nagy célokban, biztos megoldásokban, egyfajta tökéletességre való törekvésben gondolkodunk. A sok bukás nem tűnik ezzel kompatibilisnek, pedig az. Gyorsan elbaltázni, tanulni belőle a Lean UX folyamat lényege.
+A kutatás-ötletelés-prototipizálás-tesztelés körforgásával gyorsan el lehet jutni az igazán innovatív ötletekig is. Mivel eleinte nem teljes értékű terméket építünk, ezért a kockázatokat is csökkentjük. Nincs annál fájdalmasabb döntés, mint egy lefejlesztett terméket ( az összes, hozzá tartozó ráfordításával együtt) lekapcsolni.
+Cím:
+Jó és rossz ikonok az interface design-ban
+Alcím:
+(Nem kötelező megadni)
+Bevezető:
+Az ikonok hosszú ideje szerves részét képezik fizikai és digitális termékeknek egyaránt. Ugyanúgy megtalálhatóak a távkapcsolóinkon, mint az általunk napi szinten használt applikációkon vagy weboldalakon. A jó ikonhasználattal tervezőként egyértelműbbé tehetjük a képernyőn található akciókat, helyet takaríthatunk meg — ugyanakkor egy nem megfelelően megválasztott ikon félreértésekhez, és felhasználói folyamat elhagyásához vezethet.
+Cikk tartalom:
++
+Keret 1
+Keret 2
+Keret 3
+Cikk szövege...
+“An icon is a symbol, and comes to us from the Greek word eikenai, meaning “to seem or to be like”
+Az ikon szó a görög ‘eikenai’ szóból származik, ami annyit jelent: ‘valamilyennek látszani, valamilyennek lenni’
+Az ikon feladata egy felhasználó felület esetében (legyen az fizikai vagy digitális) az, hogy általa gyorsan be tudjunk azonosítani egy lépést/funkciót, csökkentsük a nyelvi korlátokat, felkeltsük a felhasználók figyelmét.
+Minek kell megfelelnie egy ikonnak?
+legyen egyértelmű -  a felhasználó könnyedén kitalálja, hogy mit reprezentál, milyen funkció elvégzésére szolgál. Nagyon fontos ismernünk a célcsoportot is, hiszen lehet olyan ikon, ami egy szakmában egyértelmű jelentést hordoz, míg egy másikban semmit/mást sem jelent.
+legyen egyszerű - itt a grafikai megvalósításra is gondolunk: az ikonoknak nagyon kis méretben is helyt kell állniuk egy oldalon: minél részletesebb egy ikon, annál nagyobb az esélye, hogy kis méretben a használatával információt vesztünk
+illeszkedjen az oldalba - fontos hogy az ikon alapvetően illeszkedjen az oldal esztétikájához, megjelenéséhez (egy nagyon íves, dinamikus megjelenéshez nem érdemes szögletes ikonokat választani)
+legyen figyelemfelkeltő - tűnjön ki a környezetében eléggé ahhoz, hogy kiemeléként szolgálhasson
+Ikontípusok és felhasználásuk
+Hasonlóságon alapuló (resemblance) ikonok:
+Ha úgy néz ki, mint egy kacsa, és gágog mint egy kacsa, akkor az kacsa
+Az emberek számára legegyértelműbb ikonok általában elterjedt, könnyen felismerhető fizikai tárgyak analógiái. Ilyen például a telefonkagyló, ami hívás kezdeményezést jelent, vagy egy kuka, ami törlésre utal. Ezeket univerzális ikonoknak nevezzük. Általában nagyon egyszerű, általános, kontextus független jelentésük van (a kuka ikon ugyanúgy értelmezhető egy webshopban, mint egy CRM rendszerben - rákattintva egy elem törlését fogjuk elérni).
+(KÉP)
+Egy érdekes példa még a mai napig mentésre szolgáló ‘floppy’ ikon. A 2000-es évek elejéig 100%-ban ebbe a csoportba sorolható volt, hiszen egy használatban lévő, elterjedt tárgy volt. Azóta viszont elvesztette ezt a fajta referencia értékét, hiszen a 2000 után születettek jó eséllyel csak egy poros doboz alján láthattak ilyet.
+Ezek általában tökéletesen megállnak önmagukban, minden kiegészítő felirat nélkül — így értékes helyet spórolhatunk egy felületen, teret engedve más, ikonokkal nem leírható információnak.
+Ráutaló (Reference) ikonok
+Ezek az ikonok még mindig általában egy tárgy képét adják, ugyanakkor a köztük és a jelentésük között lévő analógia kicsit lazább: általában nem a fizikai tárgyat, hanem a mögötte lévő koncepciót jelenítik meg. Ez alapulhat a reprezentált tárgy egy tulajdonságán (példa!!) Viszont ezzel párhuzamosan felvetődik a kérdés: vajon a felhasználónk rájön e az ikon és a funkció közti kapcsolatra? Minél távolabb áll a kép a tényleges jelentéstől, annál nehezebb lesz a felhasználók számára dekódolni azt.
+(KÉP)
+Ilyen ikon esetében nagyon fontos, hogy tisztában legyünk a felhasználás környezetével. Olyan ikont kell választanunk, ami az adott felhasználói csoport számára a megfelelő jelentést hordozza. Mindazonáltal akármennyire is érezzünk magabiztosnak magunkat a döntésünkben, érdemes az ilyen ikonokat nem csak önmagukban, hanem felirattal együtt használni - így elkerülhetjük a félreértések okozta frusztrációt.
+Egyedi (arbitrary) ikonok:
+Ugyanakkor minél összetettebb, vagy speciálisabb oldalakat tervezünk, annál nagyobb a valószínűsége, hogy egy funkció leírására egyedi ikonokat kell használnunk. Ezek általában csak az oldal és a termék kontextusában értelmezhetőek, és jó pár esetben a funkcionalitás tüzetes előismeretét igénylik. Ráadásul minél absztraktabb a jelentés, annál nehezebb arra egyértelmű ikont találni. Egy felmutatott kéz egy Treasury rendszerben jelentheti egy új ügylet felvitelét, míg egy videókonferencia alatt szolgálhat arra, hogy szót kérjünk a beszélgetésben.
+Ábra: a szükséges illusztráció leírásával közbeszúrva. Lehet link is, ha konkrét ábrát kell átrajzolni.
+Cikk szövege...
+Keretes tartalom 2:
+Cikk szövege...
+Cikk szövege...
+Ajánló 1:
+Ux.hu-n szereplő másik cikk
+Ajánló 2:
+Ajánló 3:
+Források:
+https://www.nngroup.com/articles/classifying-icons/
+Megengedő Interfacek, avagy a hibázás lehetősége TODO
+Forgiving UI
+Universal design
+Cím:
+Universal Design, vagyis egyetemes tervezés
+Alcím:
+(Nem kötelező megadni)
+Bevezető:
+A “Universal design” vagyis magyarul egyetemes tervezés egy olyan környezet tervezése és létrehozása, amely elérhető és a lehető leghasználhatóbb az emberek számára, függetlenül a koruktól, méretüktől, képességeiktől, vagy fogyatékosságuktól.
+Cikk tartalom:
++
+Keret 1
+Keret 2
+Keret 3
+Az egyetemes design egy megközelítés, amely arra törekszik, hogy a lehető legtöbb ember igényeihez igazodjon egy termék vagy szolgáltatás: legyen szó épületről, website-ról vagy hűtőszekrényről. Az egyetemes tervezés nem egy sor követelmény, melyet minden áron be kell tartani és nem is egy-egy felhasználói csoport speciális igényeinek teljes mértékű kiszolgálásáról szól. A megközelítés lényege, hogy az emberek lehető legnagyobb része képes legyen használni azt, a jó design egyik alappillére: ha a környezetünk vagy az eszközeink használhatóak, kényelmesek és elérhetőek, az mindenki számára előnnyel jár.
+Mindez persze nem azt jelenti, hogy az egyetemes tervezés során olyan megoldások jönnek létre, amely mindenki számára ugyanannyira megfelelő és használható, hanem azt, hogy a tervező minden döntési ponton azt a lehetőséget választja, amely a lehető legtöbb ember igényeit tudja kielégíteni — vagyis a design kereteket minél jobban kitolni úgy, hogy a termék vagy szolgáltatás minősége,egysége rovására ne menjen.
+Az emberek képességeinek és korlátainak figyelembevétele során sokaknak egyből eszükbe jut a kerekesszékkel való közlekedés vagy egy idősebb, gyengén látó nagyszülő, miközben apró betűs szöveg olvasásával bajlódik. Érdemes a tervezői figyelem körét kiterjeszteni azonban ennél triviálisabb, vagy csak időszakos képességbeli korlátok irányába is: amikor bevásárlás után tele van a kezünk szatyrokkal, vagy amikor telefonunk képernyőjére rásüt a nap, vagy olyan eszközt használunk először életünkben, amely működése számunkra még ismeretlen. Lehetnek ezek a korlátok pillanatnyi, időszakos, vagy állandóan fennállóak, hiszen az emberek nem egyformák, és még önmagunk sem tudunk minden pillanatban egységes szinten teljesíteni bizonyos tevékenységekben: egy megfázás után esetleg nehezebben lépcsőzünk vagy cipekedünk, és reggeli kávé előtt sokan jóval szétszórtabbak, mint a nap aktív részében.
+Ábra:  valami ilyesmi, nem kell mind, csak néhány példa
+https://cdn-images-1.medium.com/max/687/1*O_uTiQEz-z0XBX_lYSpceA.png
+Az egyetemes tervezés szemléletmód alkalmazásakor ezeket az egyénről-egyénre és időben is folyamatosan változó állapotokat, helyzeteket és képességeket kell figyelembe vennünk a design döntéhozatal során.
+Ennek értelmében a termék vagy szolgáltatás legyen mindenki számára azonos, amikor csak lehetséges, de legalábbis egyenértékű.
+Az NDA (National Disability Authority) megfogalmazásában a Universal Design definíciója:
+Egy környezet megtervezése és kivitelezése törekedjen arra, hogy az elérhető, érthető  és használható legyen
+a lehető legszélesebb kör számára,
+a legönállóbb és természetes módon,
+az élethelyzetek legszélesebb körében,
+adaptáció, módosítás, segítő eszközök vagy speciális megoldások igénybevétele nélkül; bármilyen személy számára, függetlenül az életkorától, méretétől, fizikai, érzékszervi vagy mentális egészégétől vagy fogyatékosságától,
+Az elektronikus rendszerekhez kapcsolódóan, minden digitális úton létrejövő termék, szolgáltatás vagy rendszer legyen használható bárki számára.
+Forrás: http://universaldesign.ie/What-is-Universal-Design/Definition-and-Overview/
+1997-ben építészek, terméktervezők, mérnökök és környezet tervező kutatók egy csoportja összeállt Ronaldd Mace vezetésével, és megalkották az egyetemes tervezés 7 alapelvét, melyek segítségével gyakorlatba ültethető a szemléletmód:
+Egyenlő mértékű használhatóság
+A termék használható és eladható különféle képességű emberek számára is.
+Igyekezzünk azonos lehetőségeket biztosítani a felhasználóknak. Legyen mindenki számára azonos, amikor csak lehetséges, de legalábbis egyenértékű.
+Kerüljük a felhasználók szegregálását vagy megbélyegzését.
+Minden felhasználó számára gondoskodjunk a magánélet és biztonság elérhetőségéről.
+A design legyen mindenki számára vonzó.
+Például: Egy website felolvasó szoftver használatára optimalizált, így gyengénlátó felhasználó is tudja használni, hozzájut a tartalomhoz.
+2. Rugalmasság a használatban
+A design a képességek és preferenciák széles körét támogatja.
+Legyen kiválasztható a munkamódszer.
+Biztosítsuk a jobb vagy bal kezes használatot.
+A felhasználó pontosságához alkalmazkodjunk
+Adjunk lehetőséget, hogy a felhasználó a saját ritmusában végezhesse a műveleteket.
+Például: állítható sebességű egérmutató, vagy egy múzeumban választható nyelvű audio tárlatvezetés.
+3. Egyszerű és intuitív
+Könnyű megérteni a termék használatát, függetlenül a felhasználó tapasztalatától, nyelvi és egyéb tudásától vagy a pillanatnyi koncentrációs képességétől.
+Hagyjuk el a szükségtelen bonyolultságot.
+Igazodjunk a felhasználó elvárásaihoz és intuícióihoz.
+Támogassuk a nyelvi és írási-olvasási tudás széles skáláját.
+Az információ fontosságához igazodjon azok helyzete.
+Használjunk sugalmazást és visszajelzéseket, egy feladat végén.
+Például ábrákkal és képekkel készített szerelési útmutató, a szöveges leírás helyett.
+4. Érzékelhető és észrevehető információ
+A szükséges információkat hatékonyan kommunikálja a design, függetlenül a környezeti viszonyoktól és a felhasználó érzékszervi képességeitől.
+Használjunk különböző jelző módszereket a fontos információ közlésére: például képi, szöveges és taktilis jelöléseket.
+Maximalizáljuk az olvashatóságot.
+Leírható módon különítsük el az információkat, hogy leírást társíthassunk azokhoz.
+A megoldásunk legyen kompatibilis segítő eszközökkel, melyet fogyatékossággall élők használnak.
+Például feliratozott sportközvetítés egy zajos sport-kocsmában.
+5. Hibatűrő képesség
+A design minimalizálja a veszély helyzeteket és a véletlen vagy nem szándékos cselekedetek kedvezőtlen kimeneteleit.
+Rendezzük az elemeket úgy, hogy veszélytelen, sűrűn használatosak az előtérben vannak, míg a kockázatos elemeket elhagyjuk, elkülönítjük, vagy burkoljuk.
+Használjunk egyértelmű figyelmeztetéseket a veszélyekre.
+Alkalmazzunk megbocsátó design-t.
+Kerüljük az éberséget igénylő feladatok elvégzése során a nem tudatos akciókat.
+Példa a számítógépes programokban használt “Undo” gomb, vagy megerősítés kérése a visszafordíthatatlan akciók esetén. Ugyanezt az elvet mutatja a 2 tollú slusszkulcs, melyet bármlyik irányból betehetünk a zárba.
+6. Kis fizikai erőkifejtés
+A termék hatékonyan, kényelmesen használható legyen úgy, hogy használat közben minimális a fáradás.
+Engedjük, hogy a felhasználó semleges testhelyzetben legyen.
+Csak a szükséges működtető erőt igényli a rendszer.
+Minél kevesebb ismétlődő akcióra törekedjünk.
+Csökkentsük a lehető legkisebbre a tartós erőkifejtés szükségességét
+Példák erre a nem gombos kilincsek és automatán nyíló ajtók.
+7. Megközelíthetőséghez és használathoz szükséges tér és méret
+Megfelelő méretű az eszköz, és elegendő hely legyen körülötte ahhoz, hogy azt kényelmesen meglehessen közelíteni, elérni, használni, függetlenül a felhasználó méretétől, tartásától és mozgásképességétől.
+Jól látható legyen a fontos információ az álló és ülő felhasználók számára is.
+A vezérlő elemek legyenek elérhetőek álló és ülő felhasználók számára is.
+Hagyjunk kellő helyet a felhasználó segédeszközei vagy segítője számára.
+Például a liftben kerekesszékből elérhető magasságban elhelyezett gombok.
+Összefoglaló
+Tervezőként különleges pozícióban vagyunk, legyen a területünk a terméktervezéstől az építészeten át a digitális felülettervezésg bármi: aktívan, hatással vagyunk a környezetünkre, az emberek mindennapi életére és a jövőnk alakulására. Minden, amit tervezünk és emberek fogják használni, annak a környezetnek a részét képezik, amelyben éljük az életünket. Ezért fontos az egyetemes tervezés elveit a gyakorlatba ültetni, hogy olyan világban élhessünk, amely mindannyiónk számára a lehető leghatékonyabb és legkényelmesebb tud lenni.
+Ajánló 1:
+Design thinking
+Ajánló 2:
+Business design
+Ajánló 3:
+UX design
+AGILE fejlesztés és UX / Agile UX TODO
+A fejlesztő is felhasználói élményt tervez TODO
+Digitális transzformáció és UX TODO
+Vállalati továbbképzés: ws vagy beosztottat tanfolyamra (előnyei)TODO
+A vásárlói út tervezése avagy customer journey mapping TODO
+Service Design üzleti előnyei TODO (Zsófi)
+Business és design (Zsófi)
+Cím:
+Business és Design
+Alcím:
+A design szerepe az üzleti életben
+Bevezető:
+Cikk tartalom:
++
+Keret 1
+Keret 2
+Keret 3
+A design szerepe az üzleti életben
+Milyen fajta designról beszélünk? Process, DT, service, strategy, organizational (ábra erről)
+Design mint added value, differentiator, gazdaság élénkítő
+Mi történik a piacon?
+Jelenleg az üzleti életben a következő tendencia és igény figyelhető meg:
+A piac telítődött és kiszámíthatatlan, ezért szükség van valamilyen megkülönböztetésre - ebben segíthet a Design Thinking, mint hozzáadott érték, hiszen valós problémára, valós megoldást nyújt az emberek szempontjait figyelembe véve.
+Ahhoz hogy egy cég fejlődjön és növekedjen, új technikákra új ötletekre van szüksége, így a kreativitás elengedhetetlen alkotóelem lett.
+Nem csak az ügyfeleket és felhasználókat kell jól megszólítani és valós megoldásokat nyújtani, hanem a munkavállalókat, alkalmazottakat is kreatívan kell motiválni és elkötelezetté tenni.
+A kiszámíthatatlanság, a folyton változó versenyhelyzet új megoldásokat kíván, erre válasz a Design Thinking, mint kreatív problémamegoldó eszköz.
+Stratégiai design és business design
+Stratégiai design hogyan vált business designná, mit jelent a design a business-ben
+KERET: Verganti - design-driven innovation + hármas diagram (viability, feasibility, desirability) + IDEO business design
+Mikor alkalmazzunk business designt?
+Különbségek a business design-ban, elágazások
+Felsorolás, hogy mikor érdemes (hasonló, mint DT)
+Ajánlott könyvek
+Általános könyvek a Business és Design kapcsolatáról:
+Roger L. Martin - The Design of Business
+Harvard Business Review
+Tim Brown - Change by Design: How Design Thinking Transforms Organizations and Inspires Innovation
+Alkalmazása, eszközök:
+Alexander Osterwalder - Value Proposition Design
+Alexander Osterwalder - Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers
+Patrick van der Pijl et all. - Design a Better Business
+Ajánló 1:
+Service Design üzleti előnyei
+Ajánló 2:
+Vállalati továbbképzés
+Ajánló 3:
+Mi a Design Thinking?
+Ajánlott Irodalom
+https://www.interaction-design.org/literature
+Blogok
+Smashing Magazine / https://www.smashingmagazine.com
+UX Booth / http://www.uxbooth.com
+UX Planet / https://uxplanet.org
+WebDesignerDepot / https://www.webdesignerdepot.com
+UX Myths / http://uxmyths.com
+Box and Arrows / http://boxesandarrows.com
+52 weeks of UX / http://52weeksofux.com
+Nielsen Norman Group / https://www.nngroup.com/articles/
+UX Mag / http://uxmag.com
+Könyvek
+Don Norman - The Design of Everyday Things
+Steve Krug - Don’t make me think
+Susan Weinschenk - 100 Things Every Designer Needs to Know About People
+SzótárIn progress: https://docs.google.com/spreadsheets/d/1PGf1SUX1v5iT_O1XHR3WBOeHeIanve7fXtQnDI4JM3E/edit?usp=sharing
+Output példák magyarázattalTODO

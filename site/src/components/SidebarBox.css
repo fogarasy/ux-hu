@@ -1,0 +1,48 @@
+.sidebar-box {
+  padding: var(--space-5) var(--space-6);
+  border-radius: var(--radius-md);
+  margin: var(--space-6) 0;
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+}
+
+.sidebar-box--definition {
+  background: var(--color-bg-sidebar);
+  border-left: 3px solid var(--color-accent);
+}
+
+.sidebar-box--tip {
+  background: var(--color-bg-secondary);
+  border-left: 3px solid var(--color-cat-modszertanok);
+}
+
+.sidebar-box--quote {
+  background: var(--color-bg-secondary);
+  border-left: 3px solid var(--color-text-muted);
+  font-style: italic;
+}
+
+.sidebar-box-title {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: var(--space-3);
+  color: var(--color-accent);
+}
+
+.sidebar-box--tip .sidebar-box-title {
+  color: var(--color-cat-modszertanok);
+}
+
+.sidebar-box--quote .sidebar-box-title {
+  color: var(--color-text-muted);
+}
+
+.sidebar-box-content p {
+  margin-bottom: var(--space-2);
+}
+
+.sidebar-box-content p:last-child {
+  margin-bottom: 0;
+}
